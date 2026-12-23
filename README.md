@@ -5,15 +5,28 @@
 Rakib Hosen Tamim, ORCID [0009-0000-5840-5703](https://orcid.org/0009-0000-5840-5703)
 
 The package rebuilds the data, runs every test in the paper, and checks the saved predictions
-and tables against the printed numbers.
+and tables against the printed numbers. It matches **version 2** of the manuscript.
 
 ## Quick check (about one minute)
 
 ```
 pip install -r requirements.txt          # Python 3.13.18
 cd scripts
-python verify_outputs.py                 # saved results against the numbers in the paper
+python verify_outputs.py                 # planned and secondary results
+python verify_added_checks.py            # six post hoc checks of Section 3.6
 ```
+
+Main numbers of the post hoc checks, all in `expected/added_checks/`:
+
+| Paper | Printed | File | Where |
+|---|---|---|---|
+| RQ1, Table 4 | planted signals, for example gain +0.043 at a target of 0.65 | `planted_signal_summary.csv` | one row per level; single draws in `controls_planted_*.csv` |
+| RQ1 | noise control, mean gain +0.002 | `controls_noise_*.csv` | mean of `vs_meta` over 20 draws |
+| RQ2 | each episode counted once, +0.003 [-0.010, 0.013] | `episode_weighted.csv` | `released`, `unseen`, `meta+unixcoder`, `vs_meta` |
+| RQ2 | without Chronicle-Wire, -0.023 to +0.005 | `influence.csv` | `released`, `meta+unixcoder`, `repo_id` 29301872 |
+| RQ4 | changed lines 0.657 [0.588, 0.721]; all metadata 0.534; 1.3% of pairs | `within_repository_followup.csv` | `released`, `min_prs` 2 |
+| RQ4 | averaged over pairs: 0.582, 0.602, 0.590 | `within_repository.csv` | `released`, `unseen`, `score`, column `pooled_pairs` |
+| RQ4 | recall 0.409 and its change -0.044 | `triage.csv` | `released`, `unseen`, `recall_top20_prs` |
 
 ## Full run
 
@@ -32,13 +45,24 @@ python 08_error_analysis.py
 python 09_share_check.py released
 python 09_share_check.py drop35
 python check_results.py                  # new results against expected/
+python 10_added_checks.py                # post hoc checks, read the predictions of step 03
+python 12_within_repository_followup.py
+python 11_signal_controls.py noise 0 20
+python 11_signal_controls.py planted 0 20
+python verify_added_checks.py ../results
+python 13_figures.py
 ```
+
+The rules of the post hoc checks, with the time at which each part was written, are in
+`ADDED_CHECKS_PLAN.md`.
 
 Steps 02, 05 and 06 are optional, because their output is in `data/`.
 
 | Part | Approximate time, two CPU cores, no GPU |
 |---|---|
 | All analysis steps (03, 04, 07, 08, 09) | 15 to 30 minutes |
+| 10 and 12, post hoc checks without training | 3 minutes |
+| 11, 20 draws of each control | 15 minutes |
 | 02, embeddings of 16,606 chunks (agent PRs) | 40 minutes |
 | 05, commits and diffs from about 630 GitHub repositories | 30 to 60 minutes, several GB of disk |
 | 06, data set and embeddings of 12,114 chunks (human PRs) | 30 minutes |
@@ -55,11 +79,16 @@ If several scripts run at the same time, set `B1_THREADS=1`, `OMP_NUM_THREADS=1`
 | `02_embed_unixcoder.py` | Frozen UniXcoder embeddings of agent PRs | Methods |
 | `03_agent_analysis.py` | All splits, both fusion designs, intervals and verdicts, for one label definition | RQ1, RQ2, RQ3 |
 | `04_extra_tests.py` | Metadata baselines, 50 SVD components, fix-type pipeline check | RQ1 |
-| `05_fetch_human_prs.py` | Rebuilds the commits and diffs of human and agent PRs from GitHub | RQ4 |
-| `06_build_human_data.py` | Builds the agent-versus-human data set | RQ4 |
-| `07_human_vs_agent.py` | Agent-versus-human comparison and the filter check | RQ4 |
-| `08_error_analysis.py` | Errors when the top 20% are flagged, and largest rank changes | RQ4 |
+| `05_fetch_human_prs.py` | Rebuilds the commits and diffs of human and agent PRs from GitHub | RQ5, Appendix C |
+| `06_build_human_data.py` | Builds the agent-versus-human data set | RQ5, Appendix C |
+| `07_human_vs_agent.py` | Agent-versus-human comparison and the filter check | RQ5, Appendix C |
+| `08_error_analysis.py` | Errors when the top 20% are flagged, and largest rank changes | RQ4, Appendix D |
 | `09_share_check.py` | Stability of the share of the drop that comes from shared fix PRs | RQ3 |
+| `10_added_checks.py` | Post hoc: within-repository and episode-weighted ROC-AUC, influence, triage | RQ1, RQ2, RQ4 |
+| `11_signal_controls.py` | Post hoc: noise control and planted signal (`noise 0 20`, `planted 0 20`) | RQ1 |
+| `12_within_repository_followup.py` | Exploratory: simple rules, rank averages, minimum sizes, permutation test | RQ4 |
+| `13_figures.py` | Figures 1 and 2 | RQ1, RQ4 |
+| `verify_added_checks.py` | Saved post hoc tables against the numbers printed in version 2 | RQ1, RQ2, RQ4 |
 | `verify_outputs.py` | Saved predictions and tables against `expected/paper_numbers.csv` | all |
 | `check_results.py` | A new run (`results/`) against the saved tables (`expected/`) | all |
 

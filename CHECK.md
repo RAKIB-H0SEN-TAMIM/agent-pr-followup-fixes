@@ -24,3 +24,13 @@ package and compared with the output of the original analysis code.
   verdicts, and 10 counts. It does not cover three facts in the text: the five fix episodes of
   Chronicle-Wire, the share of PRs cut by the UniXcoder input limits, and the size of the training
   set in the simple time split (script 03 prints the last one).
+
+# Check of the version 2 scripts, 23 December 2026
+
+- Scripts 10 and 12 were rerun in an empty results folder. All six tables that they write were
+  identical to the shipped files (largest difference 0).
+- Script 11 was rerun for draws 0 and 1 of both controls: 12 planted-signal rows and 2 noise rows,
+  identical to the shipped files, verdicts included. The other 18 draws were run once.
+- `verify_added_checks.py` passed: 144 printed numbers of the post hoc checks. It covers Table 4,
+  RQ2 (episodes, influence) and RQ4 (within repositories, triage).
+- `verify_outputs.py` passed again for the planned and secondary results.

@@ -1,4 +1,4 @@
-"""RQ4: does the added value of code differ between agent and human PRs?
+"""RQ5: does the added value of code differ between agent and human PRs?
 
 Needs human_frame.csv, human_term_counts.npz and human_unixcoder.npz (shipped, or made by
 steps 05 and 06).
