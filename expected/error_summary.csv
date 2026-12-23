@@ -1,0 +1,9 @@
+item,value
+shared false negatives,116.0
+recovered by UniXcoder,4.0
+lost by UniXcoder,13.0
+"lost, Chronicle-Wire",10.0
+largest rank moves,225.0
+"largest rank moves, Chronicle-Wire",134.0
+smallest move in that set,15.4
+positives with at most 10 changed lines,11.0

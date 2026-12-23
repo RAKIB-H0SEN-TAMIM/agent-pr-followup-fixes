@@ -1,0 +1,552 @@
+section,item,printed,kind,file,row,column
+"Main test, unseen repositories (value, 97.5% CI)",All metadata AUC value,0.676,number,released/scores.csv,test=unseen; metric=AUC; model=meta,value
+"Main test, unseen repositories (value, 97.5% CI)",All metadata AUC lo,0.614,number,released/scores.csv,test=unseen; metric=AUC; model=meta,lo
+"Main test, unseen repositories (value, 97.5% CI)",All metadata AUC hi,0.730,number,released/scores.csv,test=unseen; metric=AUC; model=meta,hi
+"Main test, unseen repositories (value, 97.5% CI)",All metadata PR_AUC value,0.094,number,released/scores.csv,test=unseen; metric=PR_AUC; model=meta,value
+"Main test, unseen repositories (value, 97.5% CI)",All metadata PR_AUC lo,0.058,number,released/scores.csv,test=unseen; metric=PR_AUC; model=meta,lo
+"Main test, unseen repositories (value, 97.5% CI)",All metadata PR_AUC hi,0.150,number,released/scores.csv,test=unseen; metric=PR_AUC; model=meta,hi
+"Main test, unseen repositories (value, 97.5% CI)",Size + effort AUC value,0.695,number,released/scores.csv,test=unseen; metric=AUC; model=effort,value
+"Main test, unseen repositories (value, 97.5% CI)",Size + effort AUC lo,0.625,number,released/scores.csv,test=unseen; metric=AUC; model=effort,lo
+"Main test, unseen repositories (value, 97.5% CI)",Size + effort AUC hi,0.751,number,released/scores.csv,test=unseen; metric=AUC; model=effort,hi
+"Main test, unseen repositories (value, 97.5% CI)",Size + effort PR_AUC value,0.096,number,released/scores.csv,test=unseen; metric=PR_AUC; model=effort,value
+"Main test, unseen repositories (value, 97.5% CI)",Size + effort PR_AUC lo,0.058,number,released/scores.csv,test=unseen; metric=PR_AUC; model=effort,lo
+"Main test, unseen repositories (value, 97.5% CI)",Size + effort PR_AUC hi,0.152,number,released/scores.csv,test=unseen; metric=PR_AUC; model=effort,hi
+"Main test, unseen repositories (value, 97.5% CI)",TF-IDF only AUC value,0.522,number,released/scores.csv,test=unseen; metric=AUC; model=tfidf_only,value
+"Main test, unseen repositories (value, 97.5% CI)",TF-IDF only AUC lo,0.437,number,released/scores.csv,test=unseen; metric=AUC; model=tfidf_only,lo
+"Main test, unseen repositories (value, 97.5% CI)",TF-IDF only AUC hi,0.620,number,released/scores.csv,test=unseen; metric=AUC; model=tfidf_only,hi
+"Main test, unseen repositories (value, 97.5% CI)",TF-IDF only PR_AUC value,0.055,number,released/scores.csv,test=unseen; metric=PR_AUC; model=tfidf_only,value
+"Main test, unseen repositories (value, 97.5% CI)",TF-IDF only PR_AUC lo,0.038,number,released/scores.csv,test=unseen; metric=PR_AUC; model=tfidf_only,lo
+"Main test, unseen repositories (value, 97.5% CI)",TF-IDF only PR_AUC hi,0.087,number,released/scores.csv,test=unseen; metric=PR_AUC; model=tfidf_only,hi
+"Main test, unseen repositories (value, 97.5% CI)",UniXcoder only AUC value,0.550,number,released/scores.csv,test=unseen; metric=AUC; model=unixcoder_only,value
+"Main test, unseen repositories (value, 97.5% CI)",UniXcoder only AUC lo,0.457,number,released/scores.csv,test=unseen; metric=AUC; model=unixcoder_only,lo
+"Main test, unseen repositories (value, 97.5% CI)",UniXcoder only AUC hi,0.658,number,released/scores.csv,test=unseen; metric=AUC; model=unixcoder_only,hi
+"Main test, unseen repositories (value, 97.5% CI)",UniXcoder only PR_AUC value,0.052,number,released/scores.csv,test=unseen; metric=PR_AUC; model=unixcoder_only,value
+"Main test, unseen repositories (value, 97.5% CI)",UniXcoder only PR_AUC lo,0.035,number,released/scores.csv,test=unseen; metric=PR_AUC; model=unixcoder_only,lo
+"Main test, unseen repositories (value, 97.5% CI)",UniXcoder only PR_AUC hi,0.081,number,released/scores.csv,test=unseen; metric=PR_AUC; model=unixcoder_only,hi
+"Main test, unseen repositories (value, 97.5% CI)",Metadata + TF-IDF AUC value,0.684,number,released/scores.csv,test=unseen; metric=AUC; model=meta+tfidf,value
+"Main test, unseen repositories (value, 97.5% CI)",Metadata + TF-IDF AUC lo,0.620,number,released/scores.csv,test=unseen; metric=AUC; model=meta+tfidf,lo
+"Main test, unseen repositories (value, 97.5% CI)",Metadata + TF-IDF AUC hi,0.736,number,released/scores.csv,test=unseen; metric=AUC; model=meta+tfidf,hi
+"Main test, unseen repositories (value, 97.5% CI)",Metadata + TF-IDF PR_AUC value,0.095,number,released/scores.csv,test=unseen; metric=PR_AUC; model=meta+tfidf,value
+"Main test, unseen repositories (value, 97.5% CI)",Metadata + TF-IDF PR_AUC lo,0.058,number,released/scores.csv,test=unseen; metric=PR_AUC; model=meta+tfidf,lo
+"Main test, unseen repositories (value, 97.5% CI)",Metadata + TF-IDF PR_AUC hi,0.150,number,released/scores.csv,test=unseen; metric=PR_AUC; model=meta+tfidf,hi
+"Main test, unseen repositories (value, 97.5% CI)",Metadata + UniXcoder AUC value,0.653,number,released/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,value
+"Main test, unseen repositories (value, 97.5% CI)",Metadata + UniXcoder AUC lo,0.582,number,released/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo
+"Main test, unseen repositories (value, 97.5% CI)",Metadata + UniXcoder AUC hi,0.727,number,released/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi
+"Main test, unseen repositories (value, 97.5% CI)",Metadata + UniXcoder PR_AUC value,0.087,number,released/scores.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,value
+"Main test, unseen repositories (value, 97.5% CI)",Metadata + UniXcoder PR_AUC lo,0.053,number,released/scores.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,lo
+"Main test, unseen repositories (value, 97.5% CI)",Metadata + UniXcoder PR_AUC hi,0.148,number,released/scores.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,hi
+Main gain from code,UniXcoder ROC-AUC vs_meta,-0.023,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,vs_meta
+Main gain from code,UniXcoder ROC-AUC lo,-0.066,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo
+Main gain from code,UniXcoder ROC-AUC hi,0.011,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi
+Main gain from code,UniXcoder ROC-AUC vs_effort,-0.042,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,vs_effort
+Main gain from code,UniXcoder ROC-AUC lo_effort,-0.124,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo_effort
+Main gain from code,UniXcoder ROC-AUC hi_effort,0.034,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi_effort
+Main gain from code,UniXcoder ROC-AUC verdict,NO LARGE GAIN,verdict,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,verdict_paper
+Main gain from code,TF-IDF ROC-AUC vs_meta,0.008,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,vs_meta
+Main gain from code,TF-IDF ROC-AUC lo,-0.001,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,lo
+Main gain from code,TF-IDF ROC-AUC hi,0.016,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,hi
+Main gain from code,TF-IDF ROC-AUC vs_effort,-0.011,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,vs_effort
+Main gain from code,TF-IDF ROC-AUC lo_effort,-0.054,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,lo_effort
+Main gain from code,TF-IDF ROC-AUC hi_effort,0.034,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,hi_effort
+Main gain from code,TF-IDF ROC-AUC verdict,NO LARGE GAIN,verdict,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,verdict_paper
+Main gain from code,UniXcoder PR-AUC vs_meta,-0.007,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,vs_meta
+Main gain from code,UniXcoder PR-AUC lo,-0.017,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,lo
+Main gain from code,UniXcoder PR-AUC hi,0.004,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,hi
+Main gain from code,UniXcoder PR-AUC vs_effort,-0.009,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,vs_effort
+Main gain from code,UniXcoder PR-AUC lo_effort,-0.051,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,lo_effort
+Main gain from code,UniXcoder PR-AUC hi_effort,0.035,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,hi_effort
+Main gain from code,TF-IDF PR-AUC vs_meta,0.001,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+tfidf,vs_meta
+Main gain from code,TF-IDF PR-AUC lo,-0.006,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+tfidf,lo
+Main gain from code,TF-IDF PR-AUC hi,0.006,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+tfidf,hi
+Main gain from code,TF-IDF PR-AUC vs_effort,-0.001,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+tfidf,vs_effort
+Main gain from code,TF-IDF PR-AUC lo_effort,-0.037,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+tfidf,lo_effort
+Main gain from code,TF-IDF PR-AUC hi_effort,0.033,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+tfidf,hi_effort
+"Robustness, ROC-AUC gain",Without Codex UniXcoder vs_meta,0.014,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+unixcoder,vs_meta
+"Robustness, ROC-AUC gain",Without Codex UniXcoder lo,-0.006,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+unixcoder,lo
+"Robustness, ROC-AUC gain",Without Codex UniXcoder hi,0.043,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+unixcoder,hi
+"Robustness, ROC-AUC gain",Without Codex UniXcoder vs_effort,0.062,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+unixcoder,vs_effort
+"Robustness, ROC-AUC gain",Without Codex UniXcoder lo_effort,-0.008,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+unixcoder,lo_effort
+"Robustness, ROC-AUC gain",Without Codex UniXcoder hi_effort,0.132,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+unixcoder,hi_effort
+"Robustness, ROC-AUC gain",Without Codex UniXcoder verdict,NO LARGE GAIN,verdict,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+unixcoder,verdict_paper
+"Robustness, ROC-AUC gain",Without Codex TF-IDF vs_meta,0.023,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+tfidf,vs_meta
+"Robustness, ROC-AUC gain",Without Codex TF-IDF lo,-0.005,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+tfidf,lo
+"Robustness, ROC-AUC gain",Without Codex TF-IDF hi,0.053,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+tfidf,hi
+"Robustness, ROC-AUC gain",Without Codex TF-IDF vs_effort,0.071,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+tfidf,vs_effort
+"Robustness, ROC-AUC gain",Without Codex TF-IDF lo_effort,-0.012,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+tfidf,lo_effort
+"Robustness, ROC-AUC gain",Without Codex TF-IDF hi_effort,0.142,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+tfidf,hi_effort
+"Robustness, ROC-AUC gain",Without Codex TF-IDF verdict,UNCERTAIN,verdict,released/gains.csv,test=unseen_no_codex; metric=AUC; model=meta+tfidf,verdict_paper
+"Robustness, ROC-AUC gain",Codex only UniXcoder vs_meta,-0.049,number,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+unixcoder,vs_meta
+"Robustness, ROC-AUC gain",Codex only UniXcoder lo,-0.095,number,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+unixcoder,lo
+"Robustness, ROC-AUC gain",Codex only UniXcoder hi,0.007,number,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+unixcoder,hi
+"Robustness, ROC-AUC gain",Codex only UniXcoder vs_effort,-0.063,number,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+unixcoder,vs_effort
+"Robustness, ROC-AUC gain",Codex only UniXcoder lo_effort,-0.137,number,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+unixcoder,lo_effort
+"Robustness, ROC-AUC gain",Codex only UniXcoder hi_effort,0.037,number,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+unixcoder,hi_effort
+"Robustness, ROC-AUC gain",Codex only UniXcoder verdict,NO LARGE GAIN,verdict,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+unixcoder,verdict_paper
+"Robustness, ROC-AUC gain",Codex only TF-IDF vs_meta,0.004,number,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+tfidf,vs_meta
+"Robustness, ROC-AUC gain",Codex only TF-IDF lo,-0.038,number,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+tfidf,lo
+"Robustness, ROC-AUC gain",Codex only TF-IDF hi,0.033,number,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+tfidf,hi
+"Robustness, ROC-AUC gain",Codex only TF-IDF vs_effort,-0.009,number,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+tfidf,vs_effort
+"Robustness, ROC-AUC gain",Codex only TF-IDF lo_effort,-0.057,number,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+tfidf,lo_effort
+"Robustness, ROC-AUC gain",Codex only TF-IDF hi_effort,0.046,number,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+tfidf,hi_effort
+"Robustness, ROC-AUC gain",Codex only TF-IDF verdict,NO LARGE GAIN,verdict,released/gains.csv,test=unseen_codex; metric=AUC; model=meta+tfidf,verdict_paper
+"Robustness, ROC-AUC gain","Time split, strict UniXcoder vs_meta",-0.009,number,released/gains.csv,test=time_strict; metric=AUC; model=meta+unixcoder,vs_meta
+"Robustness, ROC-AUC gain","Time split, strict UniXcoder lo",-0.030,number,released/gains.csv,test=time_strict; metric=AUC; model=meta+unixcoder,lo
+"Robustness, ROC-AUC gain","Time split, strict UniXcoder hi",0.014,number,released/gains.csv,test=time_strict; metric=AUC; model=meta+unixcoder,hi
+"Robustness, ROC-AUC gain","Time split, strict UniXcoder vs_effort",-0.045,number,released/gains.csv,test=time_strict; metric=AUC; model=meta+unixcoder,vs_effort
+"Robustness, ROC-AUC gain","Time split, strict UniXcoder lo_effort",-0.137,number,released/gains.csv,test=time_strict; metric=AUC; model=meta+unixcoder,lo_effort
+"Robustness, ROC-AUC gain","Time split, strict UniXcoder hi_effort",0.053,number,released/gains.csv,test=time_strict; metric=AUC; model=meta+unixcoder,hi_effort
+"Robustness, ROC-AUC gain","Time split, strict UniXcoder verdict",NO LARGE GAIN,verdict,released/gains.csv,test=time_strict; metric=AUC; model=meta+unixcoder,verdict_paper
+"Robustness, ROC-AUC gain","Time split, strict TF-IDF vs_meta",-0.007,number,released/gains.csv,test=time_strict; metric=AUC; model=meta+tfidf,vs_meta
+"Robustness, ROC-AUC gain","Time split, strict TF-IDF lo",-0.036,number,released/gains.csv,test=time_strict; metric=AUC; model=meta+tfidf,lo
+"Robustness, ROC-AUC gain","Time split, strict TF-IDF hi",0.023,number,released/gains.csv,test=time_strict; metric=AUC; model=meta+tfidf,hi
+"Robustness, ROC-AUC gain","Time split, strict TF-IDF vs_effort",-0.043,number,released/gains.csv,test=time_strict; metric=AUC; model=meta+tfidf,vs_effort
+"Robustness, ROC-AUC gain","Time split, strict TF-IDF lo_effort",-0.139,number,released/gains.csv,test=time_strict; metric=AUC; model=meta+tfidf,lo_effort
+"Robustness, ROC-AUC gain","Time split, strict TF-IDF hi_effort",0.054,number,released/gains.csv,test=time_strict; metric=AUC; model=meta+tfidf,hi_effort
+"Robustness, ROC-AUC gain","Time split, strict TF-IDF verdict",NO LARGE GAIN,verdict,released/gains.csv,test=time_strict; metric=AUC; model=meta+tfidf,verdict_paper
+"Robustness, ROC-AUC gain","Time split, simple UniXcoder vs_meta",-0.006,number,released/gains.csv,test=time_simple; metric=AUC; model=meta+unixcoder,vs_meta
+"Robustness, ROC-AUC gain","Time split, simple UniXcoder lo",-0.022,number,released/gains.csv,test=time_simple; metric=AUC; model=meta+unixcoder,lo
+"Robustness, ROC-AUC gain","Time split, simple UniXcoder hi",0.015,number,released/gains.csv,test=time_simple; metric=AUC; model=meta+unixcoder,hi
+"Robustness, ROC-AUC gain","Time split, simple UniXcoder vs_effort",0.001,number,released/gains.csv,test=time_simple; metric=AUC; model=meta+unixcoder,vs_effort
+"Robustness, ROC-AUC gain","Time split, simple UniXcoder lo_effort",-0.058,number,released/gains.csv,test=time_simple; metric=AUC; model=meta+unixcoder,lo_effort
+"Robustness, ROC-AUC gain","Time split, simple UniXcoder hi_effort",0.052,number,released/gains.csv,test=time_simple; metric=AUC; model=meta+unixcoder,hi_effort
+"Robustness, ROC-AUC gain","Time split, simple UniXcoder verdict",NO LARGE GAIN,verdict,released/gains.csv,test=time_simple; metric=AUC; model=meta+unixcoder,verdict_paper
+"Robustness, ROC-AUC gain","Time split, simple TF-IDF vs_meta",-0.0004,number,released/gains.csv,test=time_simple; metric=AUC; model=meta+tfidf,vs_meta
+"Robustness, ROC-AUC gain","Time split, simple TF-IDF lo",-0.012,number,released/gains.csv,test=time_simple; metric=AUC; model=meta+tfidf,lo
+"Robustness, ROC-AUC gain","Time split, simple TF-IDF hi",0.011,number,released/gains.csv,test=time_simple; metric=AUC; model=meta+tfidf,hi
+"Robustness, ROC-AUC gain","Time split, simple TF-IDF vs_effort",0.007,number,released/gains.csv,test=time_simple; metric=AUC; model=meta+tfidf,vs_effort
+"Robustness, ROC-AUC gain","Time split, simple TF-IDF lo_effort",-0.055,number,released/gains.csv,test=time_simple; metric=AUC; model=meta+tfidf,lo_effort
+"Robustness, ROC-AUC gain","Time split, simple TF-IDF hi_effort",0.057,number,released/gains.csv,test=time_simple; metric=AUC; model=meta+tfidf,hi_effort
+"Robustness, ROC-AUC gain","Time split, simple TF-IDF verdict",NO LARGE GAIN,verdict,released/gains.csv,test=time_simple; metric=AUC; model=meta+tfidf,verdict_paper
+"Robustness, ROC-AUC gain",Late fusion UniXcoder vs_meta,-0.050,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,vs_meta
+"Robustness, ROC-AUC gain",Late fusion UniXcoder lo,-0.124,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,lo
+"Robustness, ROC-AUC gain",Late fusion UniXcoder hi,0.002,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,hi
+"Robustness, ROC-AUC gain",Late fusion UniXcoder vs_effort,-0.069,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,vs_effort
+"Robustness, ROC-AUC gain",Late fusion UniXcoder lo_effort,-0.180,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,lo_effort
+"Robustness, ROC-AUC gain",Late fusion UniXcoder hi_effort,0.029,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,hi_effort
+"Robustness, ROC-AUC gain",Late fusion UniXcoder verdict,NO LARGE GAIN,verdict,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,verdict_paper
+"Robustness, ROC-AUC gain",Late fusion TF-IDF vs_meta,-0.022,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+tfidf,vs_meta
+"Robustness, ROC-AUC gain",Late fusion TF-IDF lo,-0.048,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+tfidf,lo
+"Robustness, ROC-AUC gain",Late fusion TF-IDF hi,-0.001,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+tfidf,hi
+"Robustness, ROC-AUC gain",Late fusion TF-IDF vs_effort,-0.041,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+tfidf,vs_effort
+"Robustness, ROC-AUC gain",Late fusion TF-IDF lo_effort,-0.110,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+tfidf,lo_effort
+"Robustness, ROC-AUC gain",Late fusion TF-IDF hi_effort,0.025,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+tfidf,hi_effort
+"Robustness, ROC-AUC gain",Late fusion TF-IDF verdict,UNCERTAIN (dagger),verdict,released/gains.csv,test=unseen; metric=AUC; model=fusion+tfidf,verdict_paper
+"Robustness, ROC-AUC gain",50 SVD vs_meta value,-0.047,number,extra_tests.csv,analysis=svd50; item=vs_meta; metric=AUC,value
+"Robustness, ROC-AUC gain",50 SVD vs_meta lo,-0.121,number,extra_tests.csv,analysis=svd50; item=vs_meta; metric=AUC,lo
+"Robustness, ROC-AUC gain",50 SVD vs_meta hi,0.044,number,extra_tests.csv,analysis=svd50; item=vs_meta; metric=AUC,hi
+"Robustness, ROC-AUC gain",50 SVD vs_effort value,-0.065,number,extra_tests.csv,analysis=svd50; item=vs_effort; metric=AUC,value
+"Robustness, ROC-AUC gain",50 SVD vs_effort lo,-0.155,number,extra_tests.csv,analysis=svd50; item=vs_effort; metric=AUC,lo
+"Robustness, ROC-AUC gain",50 SVD vs_effort hi,0.047,number,extra_tests.csv,analysis=svd50; item=vs_effort; metric=AUC,hi
+Labels: ROC-AUC,As released (primary) meta value,0.676,number,released/scores.csv,test=unseen; metric=AUC; model=meta,value
+Labels: ROC-AUC,As released (primary) meta lo,0.614,number,released/scores.csv,test=unseen; metric=AUC; model=meta,lo
+Labels: ROC-AUC,As released (primary) meta hi,0.730,number,released/scores.csv,test=unseen; metric=AUC; model=meta,hi
+Labels: ROC-AUC,As released (primary) effort value,0.695,number,released/scores.csv,test=unseen; metric=AUC; model=effort,value
+Labels: ROC-AUC,As released (primary) effort lo,0.625,number,released/scores.csv,test=unseen; metric=AUC; model=effort,lo
+Labels: ROC-AUC,As released (primary) effort hi,0.751,number,released/scores.csv,test=unseen; metric=AUC; model=effort,hi
+Labels: ROC-AUC,As released (primary) meta+unixcoder value,0.653,number,released/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,value
+Labels: ROC-AUC,As released (primary) meta+unixcoder lo,0.582,number,released/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo
+Labels: ROC-AUC,As released (primary) meta+unixcoder hi,0.727,number,released/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi
+Labels: ROC-AUC,Drop 35 revert-only meta value,0.678,number,drop35/scores.csv,test=unseen; metric=AUC; model=meta,value
+Labels: ROC-AUC,Drop 35 revert-only meta lo,0.598,number,drop35/scores.csv,test=unseen; metric=AUC; model=meta,lo
+Labels: ROC-AUC,Drop 35 revert-only meta hi,0.747,number,drop35/scores.csv,test=unseen; metric=AUC; model=meta,hi
+Labels: ROC-AUC,Drop 35 revert-only effort value,0.667,number,drop35/scores.csv,test=unseen; metric=AUC; model=effort,value
+Labels: ROC-AUC,Drop 35 revert-only effort lo,0.601,number,drop35/scores.csv,test=unseen; metric=AUC; model=effort,lo
+Labels: ROC-AUC,Drop 35 revert-only effort hi,0.730,number,drop35/scores.csv,test=unseen; metric=AUC; model=effort,hi
+Labels: ROC-AUC,Drop 35 revert-only meta+unixcoder value,0.711,number,drop35/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,value
+Labels: ROC-AUC,Drop 35 revert-only meta+unixcoder lo,0.638,number,drop35/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo
+Labels: ROC-AUC,Drop 35 revert-only meta+unixcoder hi,0.775,number,drop35/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi
+Labels: ROC-AUC,32 doc. reverts to negative meta value,0.679,number,docs_to_negative/scores.csv,test=unseen; metric=AUC; model=meta,value
+Labels: ROC-AUC,32 doc. reverts to negative meta lo,0.599,number,docs_to_negative/scores.csv,test=unseen; metric=AUC; model=meta,lo
+Labels: ROC-AUC,32 doc. reverts to negative meta hi,0.747,number,docs_to_negative/scores.csv,test=unseen; metric=AUC; model=meta,hi
+Labels: ROC-AUC,32 doc. reverts to negative effort value,0.658,number,docs_to_negative/scores.csv,test=unseen; metric=AUC; model=effort,value
+Labels: ROC-AUC,32 doc. reverts to negative effort lo,0.587,number,docs_to_negative/scores.csv,test=unseen; metric=AUC; model=effort,lo
+Labels: ROC-AUC,32 doc. reverts to negative effort hi,0.724,number,docs_to_negative/scores.csv,test=unseen; metric=AUC; model=effort,hi
+Labels: ROC-AUC,32 doc. reverts to negative meta+unixcoder value,0.707,number,docs_to_negative/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,value
+Labels: ROC-AUC,32 doc. reverts to negative meta+unixcoder lo,0.635,number,docs_to_negative/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo
+Labels: ROC-AUC,32 doc. reverts to negative meta+unixcoder hi,0.768,number,docs_to_negative/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi
+Labels: ROC-AUC,Drop Chronicle-Wire meta value,0.688,number,drop_chronicle_wire/scores.csv,test=unseen; metric=AUC; model=meta,value
+Labels: ROC-AUC,Drop Chronicle-Wire meta lo,0.614,number,drop_chronicle_wire/scores.csv,test=unseen; metric=AUC; model=meta,lo
+Labels: ROC-AUC,Drop Chronicle-Wire meta hi,0.747,number,drop_chronicle_wire/scores.csv,test=unseen; metric=AUC; model=meta,hi
+Labels: ROC-AUC,Drop Chronicle-Wire effort value,0.675,number,drop_chronicle_wire/scores.csv,test=unseen; metric=AUC; model=effort,value
+Labels: ROC-AUC,Drop Chronicle-Wire effort lo,0.610,number,drop_chronicle_wire/scores.csv,test=unseen; metric=AUC; model=effort,lo
+Labels: ROC-AUC,Drop Chronicle-Wire effort hi,0.731,number,drop_chronicle_wire/scores.csv,test=unseen; metric=AUC; model=effort,hi
+Labels: ROC-AUC,Drop Chronicle-Wire meta+unixcoder value,0.708,number,drop_chronicle_wire/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,value
+Labels: ROC-AUC,Drop Chronicle-Wire meta+unixcoder lo,0.640,number,drop_chronicle_wire/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo
+Labels: ROC-AUC,Drop Chronicle-Wire meta+unixcoder hi,0.764,number,drop_chronicle_wire/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi
+"Labels: size + effort minus all metadata, ROC-AUC",As released (primary) vs_meta,0.019,number,released/gains.csv,test=unseen; metric=AUC; model=effort_minus_meta,vs_meta
+"Labels: size + effort minus all metadata, ROC-AUC",As released (primary) lo,-0.029,number,released/gains.csv,test=unseen; metric=AUC; model=effort_minus_meta,lo
+"Labels: size + effort minus all metadata, ROC-AUC",As released (primary) hi,0.067,number,released/gains.csv,test=unseen; metric=AUC; model=effort_minus_meta,hi
+"Labels: size + effort minus all metadata, ROC-AUC",Drop 35 revert-only vs_meta,-0.011,number,drop35/gains.csv,test=unseen; metric=AUC; model=effort_minus_meta,vs_meta
+"Labels: size + effort minus all metadata, ROC-AUC",Drop 35 revert-only lo,-0.066,number,drop35/gains.csv,test=unseen; metric=AUC; model=effort_minus_meta,lo
+"Labels: size + effort minus all metadata, ROC-AUC",Drop 35 revert-only hi,0.054,number,drop35/gains.csv,test=unseen; metric=AUC; model=effort_minus_meta,hi
+"Labels: size + effort minus all metadata, ROC-AUC",32 doc. reverts to negative vs_meta,-0.021,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=effort_minus_meta,vs_meta
+"Labels: size + effort minus all metadata, ROC-AUC",32 doc. reverts to negative lo,-0.079,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=effort_minus_meta,lo
+"Labels: size + effort minus all metadata, ROC-AUC",32 doc. reverts to negative hi,0.044,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=effort_minus_meta,hi
+"Labels: size + effort minus all metadata, ROC-AUC",Drop Chronicle-Wire vs_meta,-0.012,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=effort_minus_meta,vs_meta
+"Labels: size + effort minus all metadata, ROC-AUC",Drop Chronicle-Wire lo,-0.055,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=effort_minus_meta,lo
+"Labels: size + effort minus all metadata, ROC-AUC",Drop Chronicle-Wire hi,0.034,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=effort_minus_meta,hi
+"Labels: UniXcoder gain, main design",As released (primary) vs_meta,-0.023,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,vs_meta
+"Labels: UniXcoder gain, main design",As released (primary) lo,-0.066,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo
+"Labels: UniXcoder gain, main design",As released (primary) hi,0.011,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi
+"Labels: UniXcoder gain, main design",As released (primary) vs_effort,-0.042,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,vs_effort
+"Labels: UniXcoder gain, main design",As released (primary) lo_effort,-0.124,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo_effort
+"Labels: UniXcoder gain, main design",As released (primary) hi_effort,0.034,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi_effort
+"Labels: UniXcoder gain, main design",As released (primary) verdict,NO LARGE GAIN,verdict,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,verdict_paper
+"Labels: UniXcoder gain, main design",Drop 35 revert-only vs_meta,0.033,number,drop35/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,vs_meta
+"Labels: UniXcoder gain, main design",Drop 35 revert-only lo,0.012,number,drop35/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo
+"Labels: UniXcoder gain, main design",Drop 35 revert-only hi,0.066,number,drop35/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi
+"Labels: UniXcoder gain, main design",Drop 35 revert-only vs_effort,0.045,number,drop35/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,vs_effort
+"Labels: UniXcoder gain, main design",Drop 35 revert-only lo_effort,-0.011,number,drop35/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo_effort
+"Labels: UniXcoder gain, main design",Drop 35 revert-only hi_effort,0.100,number,drop35/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi_effort
+"Labels: UniXcoder gain, main design",Drop 35 revert-only verdict,UNCERTAIN,verdict,drop35/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,verdict_paper
+"Labels: UniXcoder gain, main design",32 doc. reverts to negative vs_meta,0.029,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,vs_meta
+"Labels: UniXcoder gain, main design",32 doc. reverts to negative lo,0.009,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo
+"Labels: UniXcoder gain, main design",32 doc. reverts to negative hi,0.054,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi
+"Labels: UniXcoder gain, main design",32 doc. reverts to negative vs_effort,0.049,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,vs_effort
+"Labels: UniXcoder gain, main design",32 doc. reverts to negative lo_effort,-0.010,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo_effort
+"Labels: UniXcoder gain, main design",32 doc. reverts to negative hi_effort,0.112,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi_effort
+"Labels: UniXcoder gain, main design",32 doc. reverts to negative verdict,UNCERTAIN,verdict,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,verdict_paper
+"Labels: UniXcoder gain, main design",Drop Chronicle-Wire vs_meta,0.020,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,vs_meta
+"Labels: UniXcoder gain, main design",Drop Chronicle-Wire lo,0.006,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo
+"Labels: UniXcoder gain, main design",Drop Chronicle-Wire hi,0.041,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi
+"Labels: UniXcoder gain, main design",Drop Chronicle-Wire vs_effort,0.033,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,vs_effort
+"Labels: UniXcoder gain, main design",Drop Chronicle-Wire lo_effort,-0.009,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo_effort
+"Labels: UniXcoder gain, main design",Drop Chronicle-Wire hi_effort,0.072,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi_effort
+"Labels: UniXcoder gain, main design",Drop Chronicle-Wire verdict,UNCERTAIN (dagger),verdict,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,verdict_paper
+"Labels: UniXcoder gain, late fusion",As released (primary) vs_meta,-0.050,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,vs_meta
+"Labels: UniXcoder gain, late fusion",As released (primary) lo,-0.124,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,lo
+"Labels: UniXcoder gain, late fusion",As released (primary) hi,0.002,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,hi
+"Labels: UniXcoder gain, late fusion",As released (primary) vs_effort,-0.069,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,vs_effort
+"Labels: UniXcoder gain, late fusion",As released (primary) lo_effort,-0.180,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,lo_effort
+"Labels: UniXcoder gain, late fusion",As released (primary) hi_effort,0.029,number,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,hi_effort
+"Labels: UniXcoder gain, late fusion",As released (primary) verdict,NO LARGE GAIN,verdict,released/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,verdict_paper
+"Labels: UniXcoder gain, late fusion",Drop 35 revert-only vs_meta,0.024,number,drop35/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,vs_meta
+"Labels: UniXcoder gain, late fusion",Drop 35 revert-only lo,-0.003,number,drop35/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,lo
+"Labels: UniXcoder gain, late fusion",Drop 35 revert-only hi,0.058,number,drop35/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,hi
+"Labels: UniXcoder gain, late fusion",Drop 35 revert-only vs_effort,0.035,number,drop35/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,vs_effort
+"Labels: UniXcoder gain, late fusion",Drop 35 revert-only lo_effort,-0.027,number,drop35/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,lo_effort
+"Labels: UniXcoder gain, late fusion",Drop 35 revert-only hi_effort,0.096,number,drop35/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,hi_effort
+"Labels: UniXcoder gain, late fusion",Drop 35 revert-only verdict,UNCERTAIN,verdict,drop35/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,verdict_paper
+"Labels: UniXcoder gain, late fusion",32 doc. reverts to negative vs_meta,0.016,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,vs_meta
+"Labels: UniXcoder gain, late fusion",32 doc. reverts to negative lo,-0.012,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,lo
+"Labels: UniXcoder gain, late fusion",32 doc. reverts to negative hi,0.049,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,hi
+"Labels: UniXcoder gain, late fusion",32 doc. reverts to negative vs_effort,0.037,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,vs_effort
+"Labels: UniXcoder gain, late fusion",32 doc. reverts to negative lo_effort,-0.031,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,lo_effort
+"Labels: UniXcoder gain, late fusion",32 doc. reverts to negative hi_effort,0.106,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,hi_effort
+"Labels: UniXcoder gain, late fusion",32 doc. reverts to negative verdict,NO LARGE GAIN,verdict,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,verdict_paper
+"Labels: UniXcoder gain, late fusion",Drop Chronicle-Wire vs_meta,0.007,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,vs_meta
+"Labels: UniXcoder gain, late fusion",Drop Chronicle-Wire lo,-0.013,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,lo
+"Labels: UniXcoder gain, late fusion",Drop Chronicle-Wire hi,0.032,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,hi
+"Labels: UniXcoder gain, late fusion",Drop Chronicle-Wire vs_effort,0.020,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,vs_effort
+"Labels: UniXcoder gain, late fusion",Drop Chronicle-Wire lo_effort,-0.025,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,lo_effort
+"Labels: UniXcoder gain, late fusion",Drop Chronicle-Wire hi_effort,0.063,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,hi_effort
+"Labels: UniXcoder gain, late fusion",Drop Chronicle-Wire verdict,NO LARGE GAIN,verdict,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=fusion+unixcoder,verdict_paper
+Labels: TF-IDF gain,As released (primary) vs_meta,0.008,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,vs_meta
+Labels: TF-IDF gain,As released (primary) lo,-0.001,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,lo
+Labels: TF-IDF gain,As released (primary) hi,0.016,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,hi
+Labels: TF-IDF gain,As released (primary) vs_effort,-0.011,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,vs_effort
+Labels: TF-IDF gain,As released (primary) lo_effort,-0.054,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,lo_effort
+Labels: TF-IDF gain,As released (primary) hi_effort,0.034,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,hi_effort
+Labels: TF-IDF gain,As released (primary) verdict,NO LARGE GAIN,verdict,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,verdict_paper
+Labels: TF-IDF gain,Drop 35 revert-only vs_meta,-0.001,number,drop35/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,vs_meta
+Labels: TF-IDF gain,Drop 35 revert-only lo,-0.022,number,drop35/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,lo
+Labels: TF-IDF gain,Drop 35 revert-only hi,0.014,number,drop35/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,hi
+Labels: TF-IDF gain,Drop 35 revert-only vs_effort,0.010,number,drop35/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,vs_effort
+Labels: TF-IDF gain,Drop 35 revert-only lo_effort,-0.058,number,drop35/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,lo_effort
+Labels: TF-IDF gain,Drop 35 revert-only hi_effort,0.069,number,drop35/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,hi_effort
+Labels: TF-IDF gain,Drop 35 revert-only verdict,NO LARGE GAIN,verdict,drop35/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,verdict_paper
+Labels: TF-IDF gain,32 doc. reverts to negative vs_meta,0.002,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,vs_meta
+Labels: TF-IDF gain,32 doc. reverts to negative lo,-0.012,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,lo
+Labels: TF-IDF gain,32 doc. reverts to negative hi,0.018,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,hi
+Labels: TF-IDF gain,32 doc. reverts to negative vs_effort,0.023,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,vs_effort
+Labels: TF-IDF gain,32 doc. reverts to negative lo_effort,-0.041,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,lo_effort
+Labels: TF-IDF gain,32 doc. reverts to negative hi_effort,0.083,number,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,hi_effort
+Labels: TF-IDF gain,32 doc. reverts to negative verdict,NO LARGE GAIN,verdict,docs_to_negative/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,verdict_paper
+Labels: TF-IDF gain,Drop Chronicle-Wire vs_meta,0.002,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,vs_meta
+Labels: TF-IDF gain,Drop Chronicle-Wire lo,-0.015,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,lo
+Labels: TF-IDF gain,Drop Chronicle-Wire hi,0.019,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,hi
+Labels: TF-IDF gain,Drop Chronicle-Wire vs_effort,0.015,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,vs_effort
+Labels: TF-IDF gain,Drop Chronicle-Wire lo_effort,-0.031,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,lo_effort
+Labels: TF-IDF gain,Drop Chronicle-Wire hi_effort,0.060,number,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,hi_effort
+Labels: TF-IDF gain,Drop Chronicle-Wire verdict,NO LARGE GAIN,verdict,drop_chronicle_wire/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,verdict_paper
+"Labels: UniXcoder gain, PR-AUC",As released (primary) vs_meta,-0.007,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,vs_meta
+"Labels: UniXcoder gain, PR-AUC",As released (primary) lo,-0.017,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,lo
+"Labels: UniXcoder gain, PR-AUC",As released (primary) hi,0.004,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,hi
+"Labels: UniXcoder gain, PR-AUC",As released (primary) vs_effort,-0.009,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,vs_effort
+"Labels: UniXcoder gain, PR-AUC",As released (primary) lo_effort,-0.051,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,lo_effort
+"Labels: UniXcoder gain, PR-AUC",As released (primary) hi_effort,0.035,number,released/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,hi_effort
+"Labels: UniXcoder gain, PR-AUC",Drop 35 revert-only vs_meta,-0.006,number,drop35/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,vs_meta
+"Labels: UniXcoder gain, PR-AUC",Drop 35 revert-only lo,-0.022,number,drop35/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,lo
+"Labels: UniXcoder gain, PR-AUC",Drop 35 revert-only hi,0.013,number,drop35/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,hi
+"Labels: UniXcoder gain, PR-AUC",Drop 35 revert-only vs_effort,0.010,number,drop35/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,vs_effort
+"Labels: UniXcoder gain, PR-AUC",Drop 35 revert-only lo_effort,-0.034,number,drop35/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,lo_effort
+"Labels: UniXcoder gain, PR-AUC",Drop 35 revert-only hi_effort,0.072,number,drop35/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,hi_effort
+"Labels: UniXcoder gain, PR-AUC",32 doc. reverts to negative vs_meta,-0.005,number,docs_to_negative/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,vs_meta
+"Labels: UniXcoder gain, PR-AUC",32 doc. reverts to negative lo,-0.024,number,docs_to_negative/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,lo
+"Labels: UniXcoder gain, PR-AUC",32 doc. reverts to negative hi,0.010,number,docs_to_negative/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,hi
+"Labels: UniXcoder gain, PR-AUC",32 doc. reverts to negative vs_effort,0.017,number,docs_to_negative/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,vs_effort
+"Labels: UniXcoder gain, PR-AUC",32 doc. reverts to negative lo_effort,-0.032,number,docs_to_negative/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,lo_effort
+"Labels: UniXcoder gain, PR-AUC",32 doc. reverts to negative hi_effort,0.081,number,docs_to_negative/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,hi_effort
+"Labels: UniXcoder gain, PR-AUC",Drop Chronicle-Wire vs_meta,-0.007,number,drop_chronicle_wire/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,vs_meta
+"Labels: UniXcoder gain, PR-AUC",Drop Chronicle-Wire lo,-0.030,number,drop_chronicle_wire/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,lo
+"Labels: UniXcoder gain, PR-AUC",Drop Chronicle-Wire hi,0.010,number,drop_chronicle_wire/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,hi
+"Labels: UniXcoder gain, PR-AUC",Drop Chronicle-Wire vs_effort,0.016,number,drop_chronicle_wire/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,vs_effort
+"Labels: UniXcoder gain, PR-AUC",Drop Chronicle-Wire lo_effort,-0.024,number,drop_chronicle_wire/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,lo_effort
+"Labels: UniXcoder gain, PR-AUC",Drop Chronicle-Wire hi_effort,0.070,number,drop_chronicle_wire/gains.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,hi_effort
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",All metadata AUC random value,0.750,number,released/scores.csv,test=random; metric=AUC; model=meta,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",All metadata AUC fix_group value,0.723,number,released/scores.csv,test=fix_group; metric=AUC; model=meta,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",All metadata AUC unseen value,0.676,number,released/scores.csv,test=unseen; metric=AUC; model=meta,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",All metadata PR_AUC random value,0.208,number,released/scores.csv,test=random; metric=PR_AUC; model=meta,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",All metadata PR_AUC fix_group value,0.117,number,released/scores.csv,test=fix_group; metric=PR_AUC; model=meta,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",All metadata PR_AUC unseen value,0.094,number,released/scores.csv,test=unseen; metric=PR_AUC; model=meta,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Size + effort AUC random value,0.728,number,released/scores.csv,test=random; metric=AUC; model=effort,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Size + effort AUC fix_group value,0.718,number,released/scores.csv,test=fix_group; metric=AUC; model=effort,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Size + effort AUC unseen value,0.695,number,released/scores.csv,test=unseen; metric=AUC; model=effort,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Size + effort PR_AUC random value,0.138,number,released/scores.csv,test=random; metric=PR_AUC; model=effort,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Size + effort PR_AUC fix_group value,0.119,number,released/scores.csv,test=fix_group; metric=PR_AUC; model=effort,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Size + effort PR_AUC unseen value,0.096,number,released/scores.csv,test=unseen; metric=PR_AUC; model=effort,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",TF-IDF only AUC random value,0.797,number,released/scores.csv,test=random; metric=AUC; model=tfidf_only,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",TF-IDF only AUC fix_group value,0.679,number,released/scores.csv,test=fix_group; metric=AUC; model=tfidf_only,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",TF-IDF only AUC unseen value,0.522,number,released/scores.csv,test=unseen; metric=AUC; model=tfidf_only,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",TF-IDF only PR_AUC random value,0.286,number,released/scores.csv,test=random; metric=PR_AUC; model=tfidf_only,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",TF-IDF only PR_AUC fix_group value,0.098,number,released/scores.csv,test=fix_group; metric=PR_AUC; model=tfidf_only,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",TF-IDF only PR_AUC unseen value,0.055,number,released/scores.csv,test=unseen; metric=PR_AUC; model=tfidf_only,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",UniXcoder only AUC random value,0.736,number,released/scores.csv,test=random; metric=AUC; model=unixcoder_only,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",UniXcoder only AUC fix_group value,0.671,number,released/scores.csv,test=fix_group; metric=AUC; model=unixcoder_only,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",UniXcoder only AUC unseen value,0.550,number,released/scores.csv,test=unseen; metric=AUC; model=unixcoder_only,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",UniXcoder only PR_AUC random value,0.169,number,released/scores.csv,test=random; metric=PR_AUC; model=unixcoder_only,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",UniXcoder only PR_AUC fix_group value,0.080,number,released/scores.csv,test=fix_group; metric=PR_AUC; model=unixcoder_only,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",UniXcoder only PR_AUC unseen value,0.052,number,released/scores.csv,test=unseen; metric=PR_AUC; model=unixcoder_only,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Metadata + TF-IDF AUC random value,0.814,number,released/scores.csv,test=random; metric=AUC; model=meta+tfidf,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Metadata + TF-IDF AUC fix_group value,0.737,number,released/scores.csv,test=fix_group; metric=AUC; model=meta+tfidf,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Metadata + TF-IDF AUC unseen value,0.684,number,released/scores.csv,test=unseen; metric=AUC; model=meta+tfidf,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Metadata + TF-IDF PR_AUC random value,0.287,number,released/scores.csv,test=random; metric=PR_AUC; model=meta+tfidf,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Metadata + TF-IDF PR_AUC fix_group value,0.115,number,released/scores.csv,test=fix_group; metric=PR_AUC; model=meta+tfidf,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Metadata + TF-IDF PR_AUC unseen value,0.095,number,released/scores.csv,test=unseen; metric=PR_AUC; model=meta+tfidf,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Metadata + UniXcoder AUC random value,0.783,number,released/scores.csv,test=random; metric=AUC; model=meta+unixcoder,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Metadata + UniXcoder AUC fix_group value,0.736,number,released/scores.csv,test=fix_group; metric=AUC; model=meta+unixcoder,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Metadata + UniXcoder AUC unseen value,0.653,number,released/scores.csv,test=unseen; metric=AUC; model=meta+unixcoder,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Metadata + UniXcoder PR_AUC random value,0.218,number,released/scores.csv,test=random; metric=PR_AUC; model=meta+unixcoder,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Metadata + UniXcoder PR_AUC fix_group value,0.118,number,released/scores.csv,test=fix_group; metric=PR_AUC; model=meta+unixcoder,value
+"Three splits (ROC-AUC random, fix-PR, unseen; PR-AUC random, fix-PR, unseen)",Metadata + UniXcoder PR_AUC unseen value,0.087,number,released/scores.csv,test=unseen; metric=PR_AUC; model=meta+unixcoder,value
+"Three splits, ROC-AUC gain",Random UniXcoder vs_meta,0.033,number,released/gains.csv,test=random; metric=AUC; model=meta+unixcoder,vs_meta
+"Three splits, ROC-AUC gain",Random UniXcoder lo,0.008,number,released/gains.csv,test=random; metric=AUC; model=meta+unixcoder,lo
+"Three splits, ROC-AUC gain",Random UniXcoder hi,0.061,number,released/gains.csv,test=random; metric=AUC; model=meta+unixcoder,hi
+"Three splits, ROC-AUC gain",Random UniXcoder vs_effort,0.054,number,released/gains.csv,test=random; metric=AUC; model=meta+unixcoder,vs_effort
+"Three splits, ROC-AUC gain",Random UniXcoder lo_effort,0.019,number,released/gains.csv,test=random; metric=AUC; model=meta+unixcoder,lo_effort
+"Three splits, ROC-AUC gain",Random UniXcoder hi_effort,0.093,number,released/gains.csv,test=random; metric=AUC; model=meta+unixcoder,hi_effort
+"Three splits, ROC-AUC gain",Random UniXcoder verdict,HELPS,verdict,released/gains.csv,test=random; metric=AUC; model=meta+unixcoder,verdict_paper
+"Three splits, ROC-AUC gain",Random TF-IDF vs_meta,0.064,number,released/gains.csv,test=random; metric=AUC; model=meta+tfidf,vs_meta
+"Three splits, ROC-AUC gain",Random TF-IDF lo,0.036,number,released/gains.csv,test=random; metric=AUC; model=meta+tfidf,lo
+"Three splits, ROC-AUC gain",Random TF-IDF hi,0.099,number,released/gains.csv,test=random; metric=AUC; model=meta+tfidf,hi
+"Three splits, ROC-AUC gain",Random TF-IDF vs_effort,0.086,number,released/gains.csv,test=random; metric=AUC; model=meta+tfidf,vs_effort
+"Three splits, ROC-AUC gain",Random TF-IDF lo_effort,0.042,number,released/gains.csv,test=random; metric=AUC; model=meta+tfidf,lo_effort
+"Three splits, ROC-AUC gain",Random TF-IDF hi_effort,0.133,number,released/gains.csv,test=random; metric=AUC; model=meta+tfidf,hi_effort
+"Three splits, ROC-AUC gain",Random TF-IDF verdict,HELPS,verdict,released/gains.csv,test=random; metric=AUC; model=meta+tfidf,verdict_paper
+"Three splits, ROC-AUC gain",Fix-PR grouped UniXcoder vs_meta,0.013,number,released/gains.csv,test=fix_group; metric=AUC; model=meta+unixcoder,vs_meta
+"Three splits, ROC-AUC gain",Fix-PR grouped UniXcoder lo,0.0002,number,released/gains.csv,test=fix_group; metric=AUC; model=meta+unixcoder,lo
+"Three splits, ROC-AUC gain",Fix-PR grouped UniXcoder hi,0.028,number,released/gains.csv,test=fix_group; metric=AUC; model=meta+unixcoder,hi
+"Three splits, ROC-AUC gain",Fix-PR grouped UniXcoder vs_effort,0.018,number,released/gains.csv,test=fix_group; metric=AUC; model=meta+unixcoder,vs_effort
+"Three splits, ROC-AUC gain",Fix-PR grouped UniXcoder lo_effort,-0.016,number,released/gains.csv,test=fix_group; metric=AUC; model=meta+unixcoder,lo_effort
+"Three splits, ROC-AUC gain",Fix-PR grouped UniXcoder hi_effort,0.052,number,released/gains.csv,test=fix_group; metric=AUC; model=meta+unixcoder,hi_effort
+"Three splits, ROC-AUC gain",Fix-PR grouped UniXcoder verdict,UNCERTAIN (dagger),verdict,released/gains.csv,test=fix_group; metric=AUC; model=meta+unixcoder,verdict_paper
+"Three splits, ROC-AUC gain",Fix-PR grouped TF-IDF vs_meta,0.014,number,released/gains.csv,test=fix_group; metric=AUC; model=meta+tfidf,vs_meta
+"Three splits, ROC-AUC gain",Fix-PR grouped TF-IDF lo,0.0001,number,released/gains.csv,test=fix_group; metric=AUC; model=meta+tfidf,lo
+"Three splits, ROC-AUC gain",Fix-PR grouped TF-IDF hi,0.030,number,released/gains.csv,test=fix_group; metric=AUC; model=meta+tfidf,hi
+"Three splits, ROC-AUC gain",Fix-PR grouped TF-IDF vs_effort,0.019,number,released/gains.csv,test=fix_group; metric=AUC; model=meta+tfidf,vs_effort
+"Three splits, ROC-AUC gain",Fix-PR grouped TF-IDF lo_effort,-0.022,number,released/gains.csv,test=fix_group; metric=AUC; model=meta+tfidf,lo_effort
+"Three splits, ROC-AUC gain",Fix-PR grouped TF-IDF hi_effort,0.059,number,released/gains.csv,test=fix_group; metric=AUC; model=meta+tfidf,hi_effort
+"Three splits, ROC-AUC gain",Fix-PR grouped TF-IDF verdict,UNCERTAIN (dagger),verdict,released/gains.csv,test=fix_group; metric=AUC; model=meta+tfidf,verdict_paper
+"Three splits, ROC-AUC gain",Unseen repositories UniXcoder vs_meta,-0.023,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,vs_meta
+"Three splits, ROC-AUC gain",Unseen repositories UniXcoder lo,-0.066,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo
+"Three splits, ROC-AUC gain",Unseen repositories UniXcoder hi,0.011,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi
+"Three splits, ROC-AUC gain",Unseen repositories UniXcoder vs_effort,-0.042,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,vs_effort
+"Three splits, ROC-AUC gain",Unseen repositories UniXcoder lo_effort,-0.124,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,lo_effort
+"Three splits, ROC-AUC gain",Unseen repositories UniXcoder hi_effort,0.034,number,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,hi_effort
+"Three splits, ROC-AUC gain",Unseen repositories UniXcoder verdict,NO LARGE GAIN,verdict,released/gains.csv,test=unseen; metric=AUC; model=meta+unixcoder,verdict_paper
+"Three splits, ROC-AUC gain",Unseen repositories TF-IDF vs_meta,0.008,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,vs_meta
+"Three splits, ROC-AUC gain",Unseen repositories TF-IDF lo,-0.001,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,lo
+"Three splits, ROC-AUC gain",Unseen repositories TF-IDF hi,0.016,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,hi
+"Three splits, ROC-AUC gain",Unseen repositories TF-IDF vs_effort,-0.011,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,vs_effort
+"Three splits, ROC-AUC gain",Unseen repositories TF-IDF lo_effort,-0.054,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,lo_effort
+"Three splits, ROC-AUC gain",Unseen repositories TF-IDF hi_effort,0.034,number,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,hi_effort
+"Three splits, ROC-AUC gain",Unseen repositories TF-IDF verdict,NO LARGE GAIN,verdict,released/gains.csv,test=unseen; metric=AUC; model=meta+tfidf,verdict_paper
+"Random minus unseen, beyond metadata",TF-IDF only AUC beyond_metadata,0.202,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=tfidf_only,beyond_metadata
+"Random minus unseen, beyond metadata",TF-IDF only AUC lo,0.103,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=tfidf_only,lo
+"Random minus unseen, beyond metadata",TF-IDF only AUC hi,0.290,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=tfidf_only,hi
+"Random minus unseen, beyond metadata",TF-IDF only PR_AUC beyond_metadata,0.117,number,released/split_gaps.csv,metric=PR_AUC; gap=random - unseen; model=tfidf_only,beyond_metadata
+"Random minus unseen, beyond metadata",TF-IDF only PR_AUC lo,0.048,number,released/split_gaps.csv,metric=PR_AUC; gap=random - unseen; model=tfidf_only,lo
+"Random minus unseen, beyond metadata",TF-IDF only PR_AUC hi,0.190,number,released/split_gaps.csv,metric=PR_AUC; gap=random - unseen; model=tfidf_only,hi
+"Random minus unseen, beyond metadata",UniXcoder only AUC beyond_metadata,0.113,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=unixcoder_only,beyond_metadata
+"Random minus unseen, beyond metadata",UniXcoder only AUC lo,0.009,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=unixcoder_only,lo
+"Random minus unseen, beyond metadata",UniXcoder only AUC hi,0.207,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=unixcoder_only,hi
+"Random minus unseen, beyond metadata",UniXcoder only PR_AUC beyond_metadata,0.004,number,released/split_gaps.csv,metric=PR_AUC; gap=random - unseen; model=unixcoder_only,beyond_metadata
+"Random minus unseen, beyond metadata",UniXcoder only PR_AUC lo,-0.033,number,released/split_gaps.csv,metric=PR_AUC; gap=random - unseen; model=unixcoder_only,lo
+"Random minus unseen, beyond metadata",UniXcoder only PR_AUC hi,0.040,number,released/split_gaps.csv,metric=PR_AUC; gap=random - unseen; model=unixcoder_only,hi
+"Random minus unseen, beyond metadata",Metadata + TF-IDF AUC beyond_metadata,0.056,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+tfidf,beyond_metadata
+"Random minus unseen, beyond metadata",Metadata + TF-IDF AUC lo,0.026,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+tfidf,lo
+"Random minus unseen, beyond metadata",Metadata + TF-IDF AUC hi,0.094,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+tfidf,hi
+"Random minus unseen, beyond metadata",Metadata + TF-IDF PR_AUC beyond_metadata,0.079,number,released/split_gaps.csv,metric=PR_AUC; gap=random - unseen; model=meta+tfidf,beyond_metadata
+"Random minus unseen, beyond metadata",Metadata + TF-IDF PR_AUC lo,0.026,number,released/split_gaps.csv,metric=PR_AUC; gap=random - unseen; model=meta+tfidf,lo
+"Random minus unseen, beyond metadata",Metadata + TF-IDF PR_AUC hi,0.132,number,released/split_gaps.csv,metric=PR_AUC; gap=random - unseen; model=meta+tfidf,hi
+"Random minus unseen, beyond metadata",Metadata + UniXcoder AUC beyond_metadata,0.056,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+unixcoder,beyond_metadata
+"Random minus unseen, beyond metadata",Metadata + UniXcoder AUC lo,0.012,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+unixcoder,lo
+"Random minus unseen, beyond metadata",Metadata + UniXcoder AUC hi,0.100,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+unixcoder,hi
+"Random minus unseen, beyond metadata",Metadata + UniXcoder PR_AUC beyond_metadata,0.017,number,released/split_gaps.csv,metric=PR_AUC; gap=random - unseen; model=meta+unixcoder,beyond_metadata
+"Random minus unseen, beyond metadata",Metadata + UniXcoder PR_AUC lo,-0.012,number,released/split_gaps.csv,metric=PR_AUC; gap=random - unseen; model=meta+unixcoder,lo
+"Random minus unseen, beyond metadata",Metadata + UniXcoder PR_AUC hi,0.038,number,released/split_gaps.csv,metric=PR_AUC; gap=random - unseen; model=meta+unixcoder,hi
+Decomposition of the drop in gain,TF-IDF random - unseen beyond_metadata,0.056,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+tfidf,beyond_metadata
+Decomposition of the drop in gain,TF-IDF random - unseen lo,0.026,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+tfidf,lo
+Decomposition of the drop in gain,TF-IDF random - unseen hi,0.094,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+tfidf,hi
+Decomposition of the drop in gain,TF-IDF random - fix_group beyond_metadata,0.050,number,released/split_gaps.csv,metric=AUC; gap=random - fix_group; model=meta+tfidf,beyond_metadata
+Decomposition of the drop in gain,TF-IDF random - fix_group lo,0.024,number,released/split_gaps.csv,metric=AUC; gap=random - fix_group; model=meta+tfidf,lo
+Decomposition of the drop in gain,TF-IDF random - fix_group hi,0.082,number,released/split_gaps.csv,metric=AUC; gap=random - fix_group; model=meta+tfidf,hi
+Decomposition of the drop in gain,TF-IDF fix_group - unseen beyond_metadata,0.006,number,released/split_gaps.csv,metric=AUC; gap=fix_group - unseen; model=meta+tfidf,beyond_metadata
+Decomposition of the drop in gain,TF-IDF fix_group - unseen lo,-0.008,number,released/split_gaps.csv,metric=AUC; gap=fix_group - unseen; model=meta+tfidf,lo
+Decomposition of the drop in gain,TF-IDF fix_group - unseen hi,0.023,number,released/split_gaps.csv,metric=AUC; gap=fix_group - unseen; model=meta+tfidf,hi
+Decomposition of the drop in gain,TF-IDF share,89,number,released/share_check.csv,code=tfidf,share_percent
+Decomposition of the drop in gain,UniXcoder random - unseen beyond_metadata,0.056,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+unixcoder,beyond_metadata
+Decomposition of the drop in gain,UniXcoder random - unseen lo,0.012,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+unixcoder,lo
+Decomposition of the drop in gain,UniXcoder random - unseen hi,0.100,number,released/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+unixcoder,hi
+Decomposition of the drop in gain,UniXcoder random - fix_group beyond_metadata,0.020,number,released/split_gaps.csv,metric=AUC; gap=random - fix_group; model=meta+unixcoder,beyond_metadata
+Decomposition of the drop in gain,UniXcoder random - fix_group lo,0.004,number,released/split_gaps.csv,metric=AUC; gap=random - fix_group; model=meta+unixcoder,lo
+Decomposition of the drop in gain,UniXcoder random - fix_group hi,0.037,number,released/split_gaps.csv,metric=AUC; gap=random - fix_group; model=meta+unixcoder,hi
+Decomposition of the drop in gain,UniXcoder fix_group - unseen beyond_metadata,0.036,number,released/split_gaps.csv,metric=AUC; gap=fix_group - unseen; model=meta+unixcoder,beyond_metadata
+Decomposition of the drop in gain,UniXcoder fix_group - unseen lo,-0.002,number,released/split_gaps.csv,metric=AUC; gap=fix_group - unseen; model=meta+unixcoder,lo
+Decomposition of the drop in gain,UniXcoder fix_group - unseen hi,0.082,number,released/split_gaps.csv,metric=AUC; gap=fix_group - unseen; model=meta+unixcoder,hi
+Decomposition of the drop in gain,UniXcoder share,35,number,released/share_check.csv,code=unixcoder,share_percent
+"Agent vs human, ROC-AUC, unseen",All metadata Agent AUC,0.648,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=meta,AUC
+"Agent vs human, ROC-AUC, unseen",All metadata Agent lo,0.514,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=meta,lo
+"Agent vs human, ROC-AUC, unseen",All metadata Agent hi,0.759,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=meta,hi
+"Agent vs human, ROC-AUC, unseen",All metadata Human AUC,0.797,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=meta,AUC
+"Agent vs human, ROC-AUC, unseen",All metadata Human lo,0.728,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=meta,lo
+"Agent vs human, ROC-AUC, unseen",All metadata Human hi,0.854,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=meta,hi
+"Agent vs human, ROC-AUC, unseen",TF-IDF only Agent AUC,0.603,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=tfidf_only,AUC
+"Agent vs human, ROC-AUC, unseen",TF-IDF only Agent lo,0.481,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=tfidf_only,lo
+"Agent vs human, ROC-AUC, unseen",TF-IDF only Agent hi,0.721,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=tfidf_only,hi
+"Agent vs human, ROC-AUC, unseen",TF-IDF only Human AUC,0.705,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=tfidf_only,AUC
+"Agent vs human, ROC-AUC, unseen",TF-IDF only Human lo,0.639,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=tfidf_only,lo
+"Agent vs human, ROC-AUC, unseen",TF-IDF only Human hi,0.780,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=tfidf_only,hi
+"Agent vs human, ROC-AUC, unseen",UniXcoder only Agent AUC,0.581,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=unixcoder_only,AUC
+"Agent vs human, ROC-AUC, unseen",UniXcoder only Agent lo,0.440,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=unixcoder_only,lo
+"Agent vs human, ROC-AUC, unseen",UniXcoder only Agent hi,0.697,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=unixcoder_only,hi
+"Agent vs human, ROC-AUC, unseen",UniXcoder only Human AUC,0.647,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=unixcoder_only,AUC
+"Agent vs human, ROC-AUC, unseen",UniXcoder only Human lo,0.584,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=unixcoder_only,lo
+"Agent vs human, ROC-AUC, unseen",UniXcoder only Human hi,0.713,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=unixcoder_only,hi
+"Agent vs human, ROC-AUC, unseen",Metadata + TF-IDF Agent AUC,0.655,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=meta+tfidf,AUC
+"Agent vs human, ROC-AUC, unseen",Metadata + TF-IDF Agent lo,0.534,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=meta+tfidf,lo
+"Agent vs human, ROC-AUC, unseen",Metadata + TF-IDF Agent hi,0.748,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=meta+tfidf,hi
+"Agent vs human, ROC-AUC, unseen",Metadata + TF-IDF Human AUC,0.802,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=meta+tfidf,AUC
+"Agent vs human, ROC-AUC, unseen",Metadata + TF-IDF Human lo,0.731,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=meta+tfidf,lo
+"Agent vs human, ROC-AUC, unseen",Metadata + TF-IDF Human hi,0.859,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=meta+tfidf,hi
+"Agent vs human, ROC-AUC, unseen",Metadata + UniXcoder Agent AUC,0.636,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=meta+unixcoder,AUC
+"Agent vs human, ROC-AUC, unseen",Metadata + UniXcoder Agent lo,0.517,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=meta+unixcoder,lo
+"Agent vs human, ROC-AUC, unseen",Metadata + UniXcoder Agent hi,0.731,number,human_main/scores.csv,test=separate_unseen; cohort=Agent; model=meta+unixcoder,hi
+"Agent vs human, ROC-AUC, unseen",Metadata + UniXcoder Human AUC,0.795,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=meta+unixcoder,AUC
+"Agent vs human, ROC-AUC, unseen",Metadata + UniXcoder Human lo,0.729,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=meta+unixcoder,lo
+"Agent vs human, ROC-AUC, unseen",Metadata + UniXcoder Human hi,0.851,number,human_main/scores.csv,test=separate_unseen; cohort=Human; model=meta+unixcoder,hi
+"Agent vs human, gain",Unseen UniXcoder Agent gain,-0.012,number,human_main/gains.csv,test=separate_unseen; cohort=Agent; code=unixcoder,gain
+"Agent vs human, gain",Unseen UniXcoder Agent lo,-0.049,number,human_main/gains.csv,test=separate_unseen; cohort=Agent; code=unixcoder,lo
+"Agent vs human, gain",Unseen UniXcoder Agent hi,0.019,number,human_main/gains.csv,test=separate_unseen; cohort=Agent; code=unixcoder,hi
+"Agent vs human, gain",Unseen UniXcoder Human gain,-0.002,number,human_main/gains.csv,test=separate_unseen; cohort=Human; code=unixcoder,gain
+"Agent vs human, gain",Unseen UniXcoder Human lo,-0.010,number,human_main/gains.csv,test=separate_unseen; cohort=Human; code=unixcoder,lo
+"Agent vs human, gain",Unseen UniXcoder Human hi,0.010,number,human_main/gains.csv,test=separate_unseen; cohort=Human; code=unixcoder,hi
+"Agent vs human, gain",Unseen UniXcoder difference agent_minus_human,-0.010,number,human_main/differences.csv,test=separate_unseen; quantity=gain unixcoder,agent_minus_human
+"Agent vs human, gain",Unseen UniXcoder difference lo,-0.0501,number,human_main/differences.csv,test=separate_unseen; quantity=gain unixcoder,lo
+"Agent vs human, gain",Unseen UniXcoder difference hi,0.022,number,human_main/differences.csv,test=separate_unseen; quantity=gain unixcoder,hi
+"Agent vs human, gain",Unseen UniXcoder verdict,UNCERTAIN,verdict,human_main/differences.csv,test=separate_unseen; quantity=gain unixcoder,verdict
+"Agent vs human, gain",Unseen TF-IDF Agent gain,0.007,number,human_main/gains.csv,test=separate_unseen; cohort=Agent; code=tfidf,gain
+"Agent vs human, gain",Unseen TF-IDF Agent lo,-0.026,number,human_main/gains.csv,test=separate_unseen; cohort=Agent; code=tfidf,lo
+"Agent vs human, gain",Unseen TF-IDF Agent hi,0.046,number,human_main/gains.csv,test=separate_unseen; cohort=Agent; code=tfidf,hi
+"Agent vs human, gain",Unseen TF-IDF Human gain,0.005,number,human_main/gains.csv,test=separate_unseen; cohort=Human; code=tfidf,gain
+"Agent vs human, gain",Unseen TF-IDF Human lo,-0.009,number,human_main/gains.csv,test=separate_unseen; cohort=Human; code=tfidf,lo
+"Agent vs human, gain",Unseen TF-IDF Human hi,0.022,number,human_main/gains.csv,test=separate_unseen; cohort=Human; code=tfidf,hi
+"Agent vs human, gain",Unseen TF-IDF difference agent_minus_human,0.001,number,human_main/differences.csv,test=separate_unseen; quantity=gain tfidf,agent_minus_human
+"Agent vs human, gain",Unseen TF-IDF difference lo,-0.034,number,human_main/differences.csv,test=separate_unseen; quantity=gain tfidf,lo
+"Agent vs human, gain",Unseen TF-IDF difference hi,0.045,number,human_main/differences.csv,test=separate_unseen; quantity=gain tfidf,hi
+"Agent vs human, gain",Unseen TF-IDF verdict,SIMILAR,verdict,human_main/differences.csv,test=separate_unseen; quantity=gain tfidf,verdict
+"Agent vs human, gain",Random UniXcoder Agent gain,0.043,number,human_main/gains.csv,test=separate_random; cohort=Agent; code=unixcoder,gain
+"Agent vs human, gain",Random UniXcoder Agent lo,-0.0004,number,human_main/gains.csv,test=separate_random; cohort=Agent; code=unixcoder,lo
+"Agent vs human, gain",Random UniXcoder Agent hi,0.072,number,human_main/gains.csv,test=separate_random; cohort=Agent; code=unixcoder,hi
+"Agent vs human, gain",Random UniXcoder Human gain,0.004,number,human_main/gains.csv,test=separate_random; cohort=Human; code=unixcoder,gain
+"Agent vs human, gain",Random UniXcoder Human lo,-0.015,number,human_main/gains.csv,test=separate_random; cohort=Human; code=unixcoder,lo
+"Agent vs human, gain",Random UniXcoder Human hi,0.020,number,human_main/gains.csv,test=separate_random; cohort=Human; code=unixcoder,hi
+"Agent vs human, gain",Random UniXcoder difference agent_minus_human,0.039,number,human_main/differences.csv,test=separate_random; quantity=gain unixcoder,agent_minus_human
+"Agent vs human, gain",Random UniXcoder difference lo,-0.004,number,human_main/differences.csv,test=separate_random; quantity=gain unixcoder,lo
+"Agent vs human, gain",Random UniXcoder difference hi,0.074,number,human_main/differences.csv,test=separate_random; quantity=gain unixcoder,hi
+"Agent vs human, gain",Random UniXcoder verdict,UNCERTAIN,verdict,human_main/differences.csv,test=separate_random; quantity=gain unixcoder,verdict
+"Agent vs human, gain",Random TF-IDF Agent gain,0.072,number,human_main/gains.csv,test=separate_random; cohort=Agent; code=tfidf,gain
+"Agent vs human, gain",Random TF-IDF Agent lo,0.007,number,human_main/gains.csv,test=separate_random; cohort=Agent; code=tfidf,lo
+"Agent vs human, gain",Random TF-IDF Agent hi,0.131,number,human_main/gains.csv,test=separate_random; cohort=Agent; code=tfidf,hi
+"Agent vs human, gain",Random TF-IDF Human gain,0.003,number,human_main/gains.csv,test=separate_random; cohort=Human; code=tfidf,gain
+"Agent vs human, gain",Random TF-IDF Human lo,-0.017,number,human_main/gains.csv,test=separate_random; cohort=Human; code=tfidf,lo
+"Agent vs human, gain",Random TF-IDF Human hi,0.018,number,human_main/gains.csv,test=separate_random; cohort=Human; code=tfidf,hi
+"Agent vs human, gain",Random TF-IDF difference agent_minus_human,0.069,number,human_main/differences.csv,test=separate_random; quantity=gain tfidf,agent_minus_human
+"Agent vs human, gain",Random TF-IDF difference lo,-0.00003,number,human_main/differences.csv,test=separate_random; quantity=gain tfidf,lo
+"Agent vs human, gain",Random TF-IDF difference hi,0.129,number,human_main/differences.csv,test=separate_random; quantity=gain tfidf,hi
+"Agent vs human, gain",Random TF-IDF verdict,UNCERTAIN,verdict,human_main/differences.csv,test=separate_random; quantity=gain tfidf,verdict
+Other numbers in the text,"UniXcoder alone, no Codex, ROC-AUC value",0.648,number,released/scores.csv,test=unseen_no_codex; metric=AUC; model=unixcoder_only,value
+Other numbers in the text,"UniXcoder alone, no Codex, ROC-AUC lo",0.585,number,released/scores.csv,test=unseen_no_codex; metric=AUC; model=unixcoder_only,lo
+Other numbers in the text,"UniXcoder alone, no Codex, ROC-AUC hi",0.728,number,released/scores.csv,test=unseen_no_codex; metric=AUC; model=unixcoder_only,hi
+Other numbers in the text,"TF-IDF alone, no Codex, ROC-AUC value",0.629,number,released/scores.csv,test=unseen_no_codex; metric=AUC; model=tfidf_only,value
+Other numbers in the text,"TF-IDF alone, no Codex, ROC-AUC lo",0.543,number,released/scores.csv,test=unseen_no_codex; metric=AUC; model=tfidf_only,lo
+Other numbers in the text,"TF-IDF alone, no Codex, ROC-AUC hi",0.702,number,released/scores.csv,test=unseen_no_codex; metric=AUC; model=tfidf_only,hi
+Other numbers in the text,"Late fusion UniXcoder vs metadata, random split (UNCERTAIN) vs_meta",0.026,number,released/gains.csv,test=random; metric=AUC; model=fusion+unixcoder,vs_meta
+Other numbers in the text,"Late fusion UniXcoder vs metadata, random split (UNCERTAIN) lo",-0.0001,number,released/gains.csv,test=random; metric=AUC; model=fusion+unixcoder,lo
+Other numbers in the text,"Late fusion UniXcoder vs metadata, random split (UNCERTAIN) hi",0.058,number,released/gains.csv,test=random; metric=AUC; model=fusion+unixcoder,hi
+Other numbers in the text,"Late fusion UniXcoder vs metadata, random split (UNCERTAIN) verdict",UNCERTAIN,verdict,released/gains.csv,test=random; metric=AUC; model=fusion+unixcoder,verdict_paper
+Other numbers in the text,"Late fusion UniXcoder vs metadata, no Codex (UNCERTAIN) vs_meta",0.004,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=fusion+unixcoder,vs_meta
+Other numbers in the text,"Late fusion UniXcoder vs metadata, no Codex (UNCERTAIN) lo",-0.029,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=fusion+unixcoder,lo
+Other numbers in the text,"Late fusion UniXcoder vs metadata, no Codex (UNCERTAIN) hi",0.052,number,released/gains.csv,test=unseen_no_codex; metric=AUC; model=fusion+unixcoder,hi
+Other numbers in the text,"Late fusion UniXcoder vs metadata, no Codex (UNCERTAIN) verdict",UNCERTAIN,verdict,released/gains.csv,test=unseen_no_codex; metric=AUC; model=fusion+unixcoder,verdict_paper
+Other numbers in the text,"50 SVD, ROC-AUC value",0.630,number,extra_tests.csv,analysis=svd50; item=value; metric=AUC,value
+Other numbers in the text,"50 SVD, PR-AUC value",0.079,number,extra_tests.csv,analysis=svd50; item=value; metric=PR_AUC,value
+Other numbers in the text,"50 SVD, PR-AUC gain vs metadata value",-0.014,number,extra_tests.csv,analysis=svd50; item=vs_meta; metric=PR_AUC,value
+Other numbers in the text,"50 SVD, PR-AUC gain vs metadata lo",-0.046,number,extra_tests.csv,analysis=svd50; item=vs_meta; metric=PR_AUC,lo
+Other numbers in the text,"50 SVD, PR-AUC gain vs metadata hi",0.024,number,extra_tests.csv,analysis=svd50; item=vs_meta; metric=PR_AUC,hi
+Other numbers in the text,"50 SVD, PR-AUC gain vs size + effort value",-0.017,number,extra_tests.csv,analysis=svd50; item=vs_effort; metric=PR_AUC,value
+Other numbers in the text,"50 SVD, PR-AUC gain vs size + effort lo",-0.064,number,extra_tests.csv,analysis=svd50; item=vs_effort; metric=PR_AUC,lo
+Other numbers in the text,"50 SVD, PR-AUC gain vs size + effort hi",0.035,number,extra_tests.csv,analysis=svd50; item=vs_effort; metric=PR_AUC,hi
+Other numbers in the text,"Fix-type check, TF-IDF, ROC-AUC value",0.732,number,extra_tests.csv,analysis=fix_type; item=tfidf; metric=AUC,value
+Other numbers in the text,"Fix-type check, TF-IDF, ROC-AUC lo",0.700,number,extra_tests.csv,analysis=fix_type; item=tfidf; metric=AUC,lo
+Other numbers in the text,"Fix-type check, TF-IDF, ROC-AUC hi",0.763,number,extra_tests.csv,analysis=fix_type; item=tfidf; metric=AUC,hi
+Other numbers in the text,"Fix-type check, UniXcoder, ROC-AUC value",0.744,number,extra_tests.csv,analysis=fix_type; item=unixcoder; metric=AUC,value
+Other numbers in the text,"Fix-type check, UniXcoder, ROC-AUC lo",0.715,number,extra_tests.csv,analysis=fix_type; item=unixcoder; metric=AUC,lo
+Other numbers in the text,"Fix-type check, UniXcoder, ROC-AUC hi",0.774,number,extra_tests.csv,analysis=fix_type; item=unixcoder; metric=AUC,hi
+Other numbers in the text,"Drop 35, TF-IDF, total drop in gain beyond_metadata",0.075,number,drop35/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+tfidf,beyond_metadata
+Other numbers in the text,"Drop 35, TF-IDF, total drop in gain lo",0.041,number,drop35/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+tfidf,lo
+Other numbers in the text,"Drop 35, TF-IDF, total drop in gain hi",0.113,number,drop35/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+tfidf,hi
+Other numbers in the text,"Drop 35, TF-IDF, shared fix-PR part beyond_metadata",0.049,number,drop35/split_gaps.csv,metric=AUC; gap=random - fix_group; model=meta+tfidf,beyond_metadata
+Other numbers in the text,"Drop 35, TF-IDF, shared fix-PR part lo",0.022,number,drop35/split_gaps.csv,metric=AUC; gap=random - fix_group; model=meta+tfidf,lo
+Other numbers in the text,"Drop 35, TF-IDF, shared fix-PR part hi",0.081,number,drop35/split_gaps.csv,metric=AUC; gap=random - fix_group; model=meta+tfidf,hi
+Other numbers in the text,"Drop 35, TF-IDF, repository part beyond_metadata",0.026,number,drop35/split_gaps.csv,metric=AUC; gap=fix_group - unseen; model=meta+tfidf,beyond_metadata
+Other numbers in the text,"Drop 35, TF-IDF, repository part lo",0.007,number,drop35/split_gaps.csv,metric=AUC; gap=fix_group - unseen; model=meta+tfidf,lo
+Other numbers in the text,"Drop 35, TF-IDF, repository part hi",0.052,number,drop35/split_gaps.csv,metric=AUC; gap=fix_group - unseen; model=meta+tfidf,hi
+Other numbers in the text,"Drop 35, UniXcoder, total beyond_metadata",0.005,number,drop35/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+unixcoder,beyond_metadata
+Other numbers in the text,"Drop 35, UniXcoder, total lo",-0.018,number,drop35/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+unixcoder,lo
+Other numbers in the text,"Drop 35, UniXcoder, total hi",0.029,number,drop35/split_gaps.csv,metric=AUC; gap=random - unseen; model=meta+unixcoder,hi
+Other numbers in the text,"Drop 35, UniXcoder, shared fix-PR part beyond_metadata",0.012,number,drop35/split_gaps.csv,metric=AUC; gap=random - fix_group; model=meta+unixcoder,beyond_metadata
+Other numbers in the text,"Drop 35, UniXcoder, shared fix-PR part lo",-0.004,number,drop35/split_gaps.csv,metric=AUC; gap=random - fix_group; model=meta+unixcoder,lo
+Other numbers in the text,"Drop 35, UniXcoder, shared fix-PR part hi",0.029,number,drop35/split_gaps.csv,metric=AUC; gap=random - fix_group; model=meta+unixcoder,hi
+Other numbers in the text,"Drop 35, UniXcoder, repository part beyond_metadata",-0.007,number,drop35/split_gaps.csv,metric=AUC; gap=fix_group - unseen; model=meta+unixcoder,beyond_metadata
+Other numbers in the text,"Drop 35, UniXcoder, repository part lo",-0.021,number,drop35/split_gaps.csv,metric=AUC; gap=fix_group - unseen; model=meta+unixcoder,lo
+Other numbers in the text,"Drop 35, UniXcoder, repository part hi",0.008,number,drop35/split_gaps.csv,metric=AUC; gap=fix_group - unseen; model=meta+unixcoder,hi
+Other numbers in the text,"Pooled training, agent minus human, UniXcoder (SIMILAR) agent_minus_human",-0.002,number,human_main/differences.csv,test=pooled_unseen; quantity=gain unixcoder,agent_minus_human
+Other numbers in the text,"Pooled training, agent minus human, UniXcoder (SIMILAR) lo",-0.031,number,human_main/differences.csv,test=pooled_unseen; quantity=gain unixcoder,lo
+Other numbers in the text,"Pooled training, agent minus human, UniXcoder (SIMILAR) hi",0.032,number,human_main/differences.csv,test=pooled_unseen; quantity=gain unixcoder,hi
+Other numbers in the text,"Pooled training, agent minus human, UniXcoder (SIMILAR) verdict",SIMILAR,verdict,human_main/differences.csv,test=pooled_unseen; quantity=gain unixcoder,verdict
+Other numbers in the text,"Filter check (1371 agent PRs, 47 positives), agent minus human, UniXcoder, unseen (UNCERTAIN) agent_minus_human",0.013,number,human_filter_check/differences.csv,test=separate_unseen; quantity=gain unixcoder,agent_minus_human
+Other numbers in the text,"Filter check (1371 agent PRs, 47 positives), agent minus human, UniXcoder, unseen (UNCERTAIN) lo",-0.031,number,human_filter_check/differences.csv,test=separate_unseen; quantity=gain unixcoder,lo
+Other numbers in the text,"Filter check (1371 agent PRs, 47 positives), agent minus human, UniXcoder, unseen (UNCERTAIN) hi",0.0502,number,human_filter_check/differences.csv,test=separate_unseen; quantity=gain unixcoder,hi
+Other numbers in the text,"Filter check (1371 agent PRs, 47 positives), agent minus human, UniXcoder, unseen (UNCERTAIN) verdict",UNCERTAIN,verdict,human_filter_check/differences.csv,test=separate_unseen; quantity=gain unixcoder,verdict
+Other numbers in the text,"Filter check, agent minus human, UniXcoder, random split (DIFFERENT) agent_minus_human",0.062,number,human_filter_check/differences.csv,test=separate_random; quantity=gain unixcoder,agent_minus_human
+Other numbers in the text,"Filter check, agent minus human, UniXcoder, random split (DIFFERENT) lo",0.006,number,human_filter_check/differences.csv,test=separate_random; quantity=gain unixcoder,lo
+Other numbers in the text,"Filter check, agent minus human, UniXcoder, random split (DIFFERENT) hi",0.113,number,human_filter_check/differences.csv,test=separate_random; quantity=gain unixcoder,hi
+Other numbers in the text,"Filter check, agent minus human, UniXcoder, random split (DIFFERENT) verdict",DIFFERENT,verdict,human_filter_check/differences.csv,test=separate_random; quantity=gain unixcoder,verdict
+Other numbers in the text,"Pooled training, agent minus human, TF-IDF (UNCERTAIN) agent_minus_human",0.012,number,human_main/differences.csv,test=pooled_unseen; quantity=gain tfidf,agent_minus_human
+Other numbers in the text,"Pooled training, agent minus human, TF-IDF (UNCERTAIN) lo",-0.023,number,human_main/differences.csv,test=pooled_unseen; quantity=gain tfidf,lo
+Other numbers in the text,"Pooled training, agent minus human, TF-IDF (UNCERTAIN) hi",0.054,number,human_main/differences.csv,test=pooled_unseen; quantity=gain tfidf,hi
+Other numbers in the text,"Pooled training, agent minus human, TF-IDF (UNCERTAIN) verdict",UNCERTAIN,verdict,human_main/differences.csv,test=pooled_unseen; quantity=gain tfidf,verdict
+Other numbers in the text,"Human minus agent check: metadata ROC-AUC, agent minus human (post hoc) agent_minus_human",-0.148,number,human_main/differences.csv,test=separate_unseen; quantity=metadata AUC,agent_minus_human
+Other numbers in the text,"Human minus agent check: metadata ROC-AUC, agent minus human (post hoc) lo",-0.293,number,human_main/differences.csv,test=separate_unseen; quantity=metadata AUC,lo
+Other numbers in the text,"Human minus agent check: metadata ROC-AUC, agent minus human (post hoc) hi",-0.027,number,human_main/differences.csv,test=separate_unseen; quantity=metadata AUC,hi

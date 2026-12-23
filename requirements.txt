@@ -1,0 +1,11 @@
+# Python 3.13.18
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+duckdb==2.0.1
+pyarrow==27.0.0          # reads and writes Parquet files
+# only for steps 02 and 06 (embeddings)
+torch==2.16.0
+transformers==5.27.1
