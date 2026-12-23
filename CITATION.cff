@@ -10,3 +10,10 @@ authors:
     orcid: "https://orcid.org/0009-0000-5840-5703"
 repository-code: "https://github.com/RAKIB-H0SEN-TAMIM/agent-pr-followup-fixes"
 license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25572068
+    description: "Version 2.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25572067
+    description: "All versions"

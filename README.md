@@ -4,6 +4,10 @@
 
 Rakib Hosen Tamim, ORCID [0009-0000-5840-5703](https://orcid.org/0009-0000-5840-5703)
 
+Archived on Zenodo. Version 2.0.0, the one used in the manuscript:
+[10.5281/zenodo.25572068](https://doi.org/10.5281/zenodo.25572068). All versions:
+[10.5281/zenodo.25572067](https://doi.org/10.5281/zenodo.25572067).
+
 The package rebuilds the data, runs every test in the paper, and checks the saved predictions
 and tables against the printed numbers. It matches **version 2** of the manuscript.
 
