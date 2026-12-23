@@ -1,0 +1,16 @@
+{
+  "title": "Replication package for \"Does Reading the Code Help? Predicting Verified Follow-Up Fixes on Merged AI-Agent Pull Requests\"",
+  "upload_type": "software",
+  "version": "2.0.0",
+  "creators": [
+    {
+      "name": "Tamim, Rakib Hosen",
+      "affiliation": "Rajshahi University of Engineering & Technology (RUET)",
+      "orcid": "0009-0000-5840-5703"
+    }
+  ],
+  "description": "<p>Scripts, predictions, result tables, derived data and the dated rules of the post hoc checks for a study of whether code content adds predictive value over metadata for verified follow-up fixes on merged AI-agent pull requests.</p><p>The code is under the MIT licence. The files in <code>data/</code> and <code>expected/</code> are under CC BY 4.0; see <code>LICENSE-DATA.md</code> for the sources to credit.</p>",
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["AI coding agents", "pull requests", "follow-up fixes", "defect prediction", "data leakage", "empirical software engineering"]
+}
